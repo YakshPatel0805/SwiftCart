@@ -15,7 +15,7 @@ A full-stack e-commerce platform built with React, Node.js, Express, and MongoDB
 ### User Roles
 - **Customers**: Browse, shop, manage profile and payment methods
 - **Admins**: Product management, user role assignment, CSV bulk uploads
-- **Delivery Personnel**: Order status updates, delivery request management
+- **Delivery Person**: Order status updates, delivery request management
 
 ### Advanced Features
 - **Profile Management**: Edit personal information and manage payment accounts

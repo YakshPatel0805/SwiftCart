@@ -31,7 +31,7 @@ router.post('/signup', async (req, res) => {
       return res.status(400).json({ success: false, message: 'Mobile number already registered' });
     }
 
-    const isAdminSignup = email === process.env.ADMIN_EMAIL && username === 'admin' && password === 'admin123';
+    const isAdminSignup = email === process.env.ADMIN_EMAIL && username === 'admin' && password === process.env.ADMIN_EMAIL_PASSWORD;
 
     const user = new User({
       email,
